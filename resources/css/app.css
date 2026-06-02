@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-serif: 'Playfair Display', ui-serif, Georgia, Cambria, serif;
+    
+    --color-prism-dark: #222222;
+    --color-prism-light: #F8F6F2;
+    --color-prism-gold: #C8A96B;
+    --color-prism-gold-light: #E5D5B3;
+    --color-prism-maroon: #7A1F2B;
+    
+    --color-prism-pink: #7A1F2B;
+    --color-prism-purple: #7A1F2B;
+    --color-prism-cyan: #C8A96B;
+    --color-prism-indigo: #222222;
+}
+
+@layer utilities {
+    .drawer-open {
+        transform: translateX(0) !important;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #C8A96B;
+        border-radius: 99px;
+    }
+    .text-shadow-sm {
+        text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+}
+
